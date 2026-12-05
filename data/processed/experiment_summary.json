@@ -1,0 +1,30 @@
+{
+  "project": "AI-Based Semiconductor Device Characterization and Analysis",
+  "version": "2.0",
+  "dataset_type": "synthetic",
+  "random_seed": 42,
+  "synthetic_rows": 10000,
+  "virtual_devices": 100,
+  "features_used": [
+    "Temperature_K",
+    "Vgs_V",
+    "Vds_V",
+    "Threshold_Voltage_V",
+    "Kn_A_per_V2",
+    "Leakage_Current_A",
+    "Drain_Current_A"
+  ],
+  "anomaly_test_rows": 2500,
+  "injected_anomalies": 125,
+  "true_negatives": 2246,
+  "false_positives": 129,
+  "false_negatives": 87,
+  "true_positives": 38,
+  "limitations": [
+    "Diode model is idealized and omits series resistance and breakdown.",
+    "MOSFET model is simplified long-channel square-law.",
+    "Synthetic dataset is not experimental data.",
+    "Injected anomalies are artificial perturbations.",
+    "AI metrics do not establish real defect-detection capability."
+  ]
+}

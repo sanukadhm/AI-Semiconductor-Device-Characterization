@@ -1,0 +1,5 @@
+Fault_Type,Samples,True_Anomalies,Flagged,Flag_Rate
+Artificial high leakage,42,42,30,0.7142857142857143
+Artificial low drain current,41,41,1,0.024390243902439025
+Artificial threshold shift,42,42,7,0.16666666666666666
+Normal,2375,0,129,0.05431578947368421

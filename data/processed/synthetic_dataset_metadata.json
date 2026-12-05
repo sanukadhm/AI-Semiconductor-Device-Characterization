@@ -1,0 +1,13 @@
+{
+  "dataset_type": "synthetic",
+  "generator": "simplified NMOS square-law plus illustrative leakage approximation",
+  "random_seed": 42,
+  "number_of_devices": 100,
+  "measurements_per_device": 100,
+  "total_rows": 10000,
+  "temperature_range_K": [
+    250.0,
+    400.0
+  ],
+  "warning": "Not experimental data; not calibrated to a commercial device."
+}
